@@ -2,7 +2,7 @@
 
 My personal portfolio website, built with **Next.js**, **TypeScript** and **Tailwind CSS**, with animations in **Framer Motion**.
 
-🔗 **Live site:** https://personal-portfolio-gamma-rouge-28.vercel.app
+🔗 **Live site:** https://personal-portfolio-six-lovat-51.vercel.app
 
 ## Sections
 
